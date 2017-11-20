@@ -2,7 +2,7 @@
 
 * Roadmap
 
- * [[Structure|The large scale structure]]
+ * [[The large scale structure|structure]]
  * [[The mugui class|mugui]]
  * [[The mucomponents class|mucomponents]]
  * [[The muprompt class|muprompt]]
