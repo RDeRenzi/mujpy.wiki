@@ -2,4 +2,11 @@
 
 * Roadmap
 
- * [[Structure| The large scale structure]]
+ * [[Structure|The large scale structure]]
+ * [[The mugui class|mugui]]
+ * [[The mucomponents class|mucomponents]]
+ * [[The muprompt class|muprompt]]
+ * [[The aux module|aux]]
+ * [[The musr2py class| musr2py]]
+ * [[To be done|todo]]
+ 
