@@ -1,3 +1,5 @@
+## The large scale structure 
+
 mujpy relies on the following extra modules: numpy, scipy, ipywidgets, iminuit, matplotlib, dill.
 It is made of the following classes
 
