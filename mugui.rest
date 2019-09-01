@@ -26,7 +26,7 @@ LIST OF METHODS::
         self.__path__ = os.path.dirname(MuJPyName) # default is jupyter path
         self.__logopath__ = os.path.join(self.__path__,"logo") # where logo is 
         self.__startuppath__ = os.getcwd() # working directory, in which, in case, to find mujpy_setup.pkl 
-# mujpy layout
+        # mujpy layout
         self.button_color = 'lightgreen'
         self.button_color_off = 'gray'
         #####################################
