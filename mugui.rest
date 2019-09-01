@@ -29,11 +29,9 @@ LIST OF METHODS::
 # mujpy layout
         self.button_color = 'lightgreen'
         self.button_color_off = 'gray'
-
         #####################################
         # actually produces the gui interface
         #####################################
-
         self.gui() # this calls gui(self), draws the ipywidgets gui and defines the methods therein
         self.output() # this calls output(self) that defines self._output_
         self.setup()  # this draws the setub tab and defines the methods therein
@@ -41,7 +39,6 @@ LIST OF METHODS::
         self.fit() # this draws the fit tab and defines the methods therein
         self.fft() # this draws the fft tab and defines the methods therein
         self.plots()  # this defines the plot methods
-
         #####################################
         # static figures 
         ########################## 
