@@ -1,0 +1,51 @@
+LIST OF METHODS::
+        # constants
+        self.TauMu_mus = 2.1969811 # numbers are from Particle Data Group 2017
+        self.TauPi_ns = 2.6033 # numbers are from Particle Data Group 2017
+        self.gamma_Mu_MHzperT = 3.183345142*C['proton gyromag. ratio over 2 pi'][0]  
+        self.gamma_e_MHzperT = C['electron gyromag. ratio over 2 pi'][0]
+        # initializations
+        self.offset0 = 7 # initial value
+        self.offset = [] # for asymmetry
+        self.firstbin = 0 # for fit
+        self.second_plateau = 100 # for prompt fit
+        self.peakheight = 100000. # for prompt fit
+        self.peakwidth = 1.   # broad guesses for default prompt
+        self.histoLength = 7900 # initialize suppose no histo is ever shorter
+        self.bin_range0 = '0,500' # initialize (for plots, counter inspection)
+        self.nt0_run = [] # initialize t0 bin for each histo
+        self._global_ = False # default is single fit 
+        self.thermo = 1 # sample thermometer is 1 on gps (check or adapt to other instruments)
+        self.binwidth_ns = [] # this way the first call to asymmetry(_the_runs_) initializes self.time
+        self.grouping = {'forward':np.array([1]),'backward':np.array([0])} # normal dict, this is a gps longitudinal asymmetry grouping
+        self._the_runs_ = []  # if self._the_runs_: produces False, to check whether the handle is already created
+        self.first_t0plot = True
+        self.fitargs= [] # initialize
+        # mujpy paths
+        self.__path__ = os.path.dirname(MuJPyName) # default is jupyter path
+        self.__logopath__ = os.path.join(self.__path__,"logo") # where logo is 
+        self.__startuppath__ = os.getcwd() # working directory, in which, in case, to find mujpy_setup.pkl 
+# mujpy layout
+        self.button_color = 'lightgreen'
+        self.button_color_off = 'gray'
+
+        #####################################
+        # actually produces the gui interface
+        #####################################
+
+        self.gui() # this calls gui(self), draws the ipywidgets gui and defines the methods therein
+        self.output() # this calls output(self) that defines self._output_
+        self.setup()  # this draws the setub tab and defines the methods therein
+        self.suite() # this draws the suite tab and defines the methods therein
+        self.fit() # this draws the fit tab and defines the methods therein
+        self.fft() # this draws the fft tab and defines the methods therein
+        self.plots()  # this defines the plot methods
+
+        #####################################
+        # static figures 
+        ########################## 
+        self.fig_fit = [] # initialize to false, it will become a pyplot.subplots instance 
+        self.fig_fft = [] # initialize to false, it will become a pyplot.subplots instance
+        self.fig_multiplot = []
+        self.fig_counters = []
+        self.fig_tlog = []
